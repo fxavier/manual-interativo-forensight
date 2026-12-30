@@ -1,0 +1,1480 @@
+{
+ "sizes": {
+  "01-primeira-conta": [
+   1280,
+   800
+  ],
+  "01b-primeira-conta-cheia": [
+   1280,
+   800
+  ],
+  "02b-entrar-cheio": [
+   1280,
+   800
+  ],
+  "03b-criar-conta": [
+   1280,
+   800
+  ],
+  "04-palavra-temporaria": [
+   1280,
+   800
+  ],
+  "05-contas": [
+   1280,
+   800
+  ],
+  "06b-definir-cheio": [
+   1280,
+   800
+  ],
+  "07-chave-por-verificar": [
+   1280,
+   800
+  ],
+  "08-verificar": [
+   1280,
+   800
+  ],
+  "09-chave-verificada": [
+   1280,
+   800
+  ],
+  "09b-gerar": [
+   1280,
+   800
+  ],
+  "10-codigo-recuperacao": [
+   1280,
+   800
+  ],
+  "11b-testar-cheio": [
+   1280,
+   800
+  ],
+  "12-chaves-prontas": [
+   1280,
+   800
+  ],
+  "13-licenca": [
+   1280,
+   800
+  ],
+  "14-gerir-conta": [
+   1280,
+   800
+  ],
+  "14b-repor": [
+   1280,
+   800
+  ],
+  "15-casos-vazio": [
+   1280,
+   800
+  ],
+  "16-criar-caso": [
+   1280,
+   800
+  ],
+  "17-caso-novo": [
+   1280,
+   800
+  ],
+  "17b-lista-casos": [
+   1280,
+   800
+  ],
+  "18-incluir-membro": [
+   1280,
+   800
+  ],
+  "19-membros": [
+   1280,
+   800
+  ],
+  "20-origem": [
+   1280,
+   800
+  ],
+  "21-preparar": [
+   1280,
+   800
+  ],
+  "22b-telefone-inteiro": [
+   1280,
+   1250
+  ],
+  "23-plano": [
+   1280,
+   1250
+  ],
+  "24-a-importar": [
+   1500,
+   900
+  ],
+  "24b-cancelada": [
+   1500,
+   900
+  ],
+  "25-importado": [
+   1280,
+   800
+  ],
+  "26-pasta": [
+   1280,
+   800
+  ],
+  "27-pasta-plano": [
+   1280,
+   800
+  ],
+  "30-resumo-examinador": [
+   1280,
+   800
+  ],
+  "32-resumo-analisado": [
+   1280,
+   800
+  ],
+  "33-evidencia-telefone": [
+   1500,
+   900
+  ],
+  "34-abrir-whatsapp": [
+   1500,
+   900
+  ],
+  "34b-whatsapp-aberto": [
+   1500,
+   900
+  ],
+  "35-identificar": [
+   1500,
+   900
+  ],
+  "36-tipos-Pen": [
+   1500,
+   900
+  ],
+  "37-documentos-Pen": [
+   1500,
+   900
+  ],
+  "38-exif-Pen": [
+   1500,
+   900
+  ],
+  "40-ficheiro-pdf": [
+   1500,
+   900
+  ],
+  "41-ficheiro-marcado": [
+   1500,
+   900
+  ],
+  "42-ficheiro-zip": [
+   1500,
+   900
+  ],
+  "43-juntar-lista": [
+   1500,
+   900
+  ],
+  "44-lista-junta": [
+   1500,
+   1150
+  ],
+  "45-copias": [
+   1500,
+   900
+  ],
+  "46-verificado": [
+   1500,
+   900
+  ],
+  "50-artefactos": [
+   1500,
+   900
+  ],
+  "51-pesquisa": [
+   1500,
+   900
+  ],
+  "51-relatorio-pdf": [
+   910,
+   1287
+  ],
+  "52-marcado": [
+   1500,
+   900
+  ],
+  "53-juntar-ficheiros": [
+   1500,
+   900
+  ],
+  "54-documento-encontrado": [
+   1500,
+   900
+  ],
+  "55-marcados": [
+   1500,
+   900
+  ],
+  "56-recuperados": [
+   1500,
+   900
+  ],
+  "57-linha-tempo": [
+   1500,
+   900
+  ],
+  "57b-dia": [
+   1500,
+   900
+  ],
+  "58-ligacoes": [
+   1500,
+   900
+  ],
+  "58b-desenho": [
+   1500,
+   900
+  ],
+  "58c-registos": [
+   1500,
+   900
+  ],
+  "59b-conversa-imagem": [
+   1500,
+   900
+  ],
+  "60-imagens": [
+   1500,
+   900
+  ],
+  "61-comparar": [
+   1500,
+   900
+  ],
+  "62-parecidas": [
+   1500,
+   1250
+  ],
+  "63-analise": [
+   1500,
+   900
+  ],
+  "64-comparar": [
+   1500,
+   900
+  ],
+  "65-resumo-avisos": [
+   1500,
+   900
+  ],
+  "66-tabelas": [
+   1500,
+   900
+  ],
+  "70-relatorio": [
+   1500,
+   900
+  ],
+  "71-ver-o-que-sai": [
+   1500,
+   900
+  ],
+  "71b-palavra": [
+   1500,
+   900
+  ],
+  "72-relatorio-guardado": [
+   1500,
+   900
+  ],
+  "73-pacote": [
+   1500,
+   900
+  ],
+  "74-codigo-pacote": [
+   1500,
+   900
+  ],
+  "75-pacote-guardado": [
+   1500,
+   900
+  ],
+  "80-custodia": [
+   1500,
+   900
+  ],
+  "81-declarar": [
+   1500,
+   900
+  ],
+  "82-comparado": [
+   1500,
+   900
+  ],
+  "83-bloqueada": [
+   1500,
+   900
+  ],
+  "84-revisor": [
+   1280,
+   800
+  ],
+  "85-licenca": [
+   1500,
+   900
+  ],
+  "86-recuperar": [
+   1500,
+   900
+  ],
+  "87-anular": [
+   1500,
+   900
+  ],
+  "88-anulada": [
+   1500,
+   900
+  ],
+  "89-iphone": [
+   1500,
+   900
+  ],
+  "90-iphone-plano": [
+   1500,
+   900
+  ],
+  "91-iphone-fim": [
+   1500,
+   900
+  ],
+  "92-backup": [
+   1500,
+   900
+  ],
+  "94-backup-mensagens": [
+   1500,
+   900
+  ],
+  "95-iphone-sms": [
+   1500,
+   900
+  ],
+  "96-resumo-final": [
+   1500,
+   900
+  ],
+  "97-fechado": [
+   1500,
+   900
+  ],
+  "98-reabrir": [
+   1500,
+   900
+  ]
+ },
+ "places": {
+  "01-primeira-conta|t:Este computador marca": [
+   465,
+   282,
+   350,
+   54
+  ],
+  "01b-primeira-conta-cheia|i:Nome da pessoa": [
+   465,
+   365,
+   350,
+   28
+  ],
+  "01b-primeira-conta-cheia|i:Nome de utilizador": [
+   465,
+   421,
+   350,
+   28
+  ],
+  "01b-primeira-conta-cheia|i:Palavra-passe": [
+   465,
+   514,
+   350,
+   28
+  ],
+  "01b-primeira-conta-cheia|b:Criar conta": [
+   465,
+   626,
+   350,
+   28
+  ],
+  "02b-entrar-cheio|b:Entrar": [
+   465,
+   482,
+   350,
+   28
+  ],
+  "03b-criar-conta|b:Contas": [
+   0,
+   117,
+   207,
+   31
+  ],
+  "03b-criar-conta|i:Nome da pessoa": [
+   233,
+   310,
+   768,
+   28
+  ],
+  "03b-criar-conta|i:Perfil": [
+   233,
+   442,
+   768,
+   28
+  ],
+  "03b-criar-conta|b:Criar conta": [
+   233,
+   478,
+   86,
+   28
+  ],
+  "04-palavra-temporaria|e:output": [
+   220,
+   343,
+   260,
+   20
+  ],
+  "04-palavra-temporaria|b:Já a copiei": [
+   220,
+   428,
+   84,
+   28
+  ],
+  "06b-definir-cheio|i:Palavra-passe nova": [
+   465,
+   403,
+   350,
+   28
+  ],
+  "06b-definir-cheio|b:Definir palavra-passe": [
+   465,
+   515,
+   350,
+   28
+  ],
+  "07-chave-por-verificar|b:Chaves": [
+   0,
+   148,
+   207,
+   31
+  ],
+  "07-chave-por-verificar|t:Código:": [
+   233,
+   103,
+   200,
+   18
+  ],
+  "08-verificar|b:Verificar com outra pessoa": [
+   233,
+   192,
+   163,
+   16
+  ],
+  "08-verificar|i:Nome de utilizador": [
+   233,
+   300,
+   494,
+   28
+  ],
+  "08-verificar|b:Confirmar a chave": [
+   233,
+   392,
+   131,
+   28
+  ],
+  "09-chave-verificada|c:A sua chave": [
+   220,
+   57,
+   520,
+   104
+  ],
+  "09b-gerar|c:Chave de recuperação": [
+   748,
+   57,
+   520,
+   277
+  ],
+  "09b-gerar|b:Gerar chave de recuperação": [
+   761,
+   293,
+   193,
+   28
+  ],
+  "10-codigo-recuperacao|e:output": [
+   761,
+   213,
+   423,
+   21
+  ],
+  "10-codigo-recuperacao|b:Já o escrevi em papel": [
+   761,
+   317,
+   153,
+   28
+  ],
+  "11b-testar-cheio|i:Código de recuperação": [
+   761,
+   194,
+   494,
+   28
+  ],
+  "11b-testar-cheio|b:Testar a cópia guardada": [
+   761,
+   250,
+   166,
+   28
+  ],
+  "12-chaves-prontas|c:Chave de recuperação": [
+   748,
+   57,
+   520,
+   76
+  ],
+  "13-licenca|e:output": [
+   422,
+   156,
+   260,
+   20
+  ],
+  "13-licenca|b:Instalar licença…": [
+   233,
+   213,
+   122,
+   28
+  ],
+  "14-gerir-conta|b:Mudar perfil": [
+   795,
+   567,
+   93,
+   28
+  ],
+  "14b-repor|t:Só para quem a perdeu": [
+   795,
+   630,
+   449,
+   110
+  ],
+  "15-casos-vazio|b:Criar caso": [
+   1174,
+   64,
+   81,
+   28
+  ],
+  "16-criar-caso|i:Referência": [
+   233,
+   149,
+   768,
+   28
+  ],
+  "16-criar-caso|i:Descrição": [
+   233,
+   224,
+   768,
+   28
+  ],
+  "16-criar-caso|i:Número de processo": [
+   233,
+   357,
+   768,
+   28
+  ],
+  "16-criar-caso|i:Segundo membro": [
+   233,
+   413,
+   768,
+   28
+  ],
+  "16-criar-caso|b:Criar caso": [
+   233,
+   485,
+   81,
+   28
+  ],
+  "17-caso-novo|k:context": [
+   212,
+   8,
+   364,
+   28
+  ],
+  "17b-lista-casos|b:Procurar casos para recuperar": [
+   964,
+   64,
+   206,
+   28
+  ],
+  "18-incluir-membro|b:Gerir caso": [
+   233,
+   376,
+   69,
+   17
+  ],
+  "18-incluir-membro|i:Pessoa": [
+   233,
+   449,
+   313,
+   28
+  ],
+  "18-incluir-membro|b:Incluir membro": [
+   233,
+   521,
+   110,
+   28
+  ],
+  "18-incluir-membro|b:Retirar membro": [
+   233,
+   694,
+   113,
+   28
+  ],
+  "19-membros|c:Caso": [
+   220,
+   57,
+   339,
+   438
+  ],
+  "20-origem|b:Como preparar o telefone": [
+   220,
+   239,
+   156,
+   17
+  ],
+  "20-origem|b:Extrair de um telefone": [
+   237,
+   145,
+   153,
+   28
+  ],
+  "20-origem|b:Importar pasta": [
+   941,
+   145,
+   108,
+   28
+  ],
+  "21-preparar|#212,262,1060,150": [
+   212,
+   262,
+   1060,
+   150
+  ],
+  "21-preparar|#212,418,1060,190": [
+   212,
+   418,
+   1060,
+   190
+  ],
+  "22b-telefone-inteiro|t:telefone: ": [
+   401,
+   197,
+   600,
+   18
+  ],
+  "22b-telefone-inteiro|e:fieldset": [
+   235,
+   223,
+   764,
+   157
+  ],
+  "22b-telefone-inteiro|i:Origem": [
+   233,
+   508,
+   768,
+   28
+  ],
+  "22b-telefone-inteiro|b:Continuar: rever o plano": [
+   233,
+   696,
+   166,
+   28
+  ],
+  "23-plano|c:Plano da importação": [
+   220,
+   88,
+   1048,
+   398
+  ],
+  "23-plano|b:Confirmar e importar": [
+   233,
+   445,
+   146,
+   28
+  ],
+  "24-a-importar|c:A importar": [
+   220,
+   88,
+   1268,
+   156
+  ],
+  "24-a-importar|#408,870,236,26": [
+   408,
+   870,
+   236,
+   26
+  ],
+  "24-a-importar|b:Cancelar a importação": [
+   233,
+   203,
+   157,
+   28
+  ],
+  "24b-cancelada|c:Última importação": [
+   220,
+   264,
+   1268,
+   153
+  ],
+  "25-importado|c:Última importação": [
+   220,
+   264,
+   1048,
+   132
+  ],
+  "26-pasta|i:Origem": [
+   233,
+   179,
+   768,
+   28
+  ],
+  "27-pasta-plano|b:Confirmar e importar": [
+   233,
+   328,
+   146,
+   28
+  ],
+  "30-resumo-examinador|b:Analisar o que falta": [
+   927,
+   146,
+   136,
+   28
+  ],
+  "32-resumo-analisado|#920,214,325,185": [
+   920,
+   214,
+   325,
+   185
+  ],
+  "32-resumo-analisado|#927,146,183,28": [
+   927,
+   146,
+   183,
+   28
+  ],
+  "33-evidencia-telefone|b:Ler data, local": [
+   1195,
+   515,
+   252,
+   28
+  ],
+  "34-abrir-whatsapp|i:Cópia": [
+   1195,
+   437,
+   265,
+   28
+  ],
+  "34-abrir-whatsapp|i:Ou a chave de 64": [
+   1195,
+   672,
+   265,
+   28
+  ],
+  "34-abrir-whatsapp|b:Abrir a cópia": [
+   1195,
+   812,
+   96,
+   28
+  ],
+  "34b-whatsapp-aberto|b:Mensagens 74": [
+   586,
+   150,
+   130,
+   28
+  ],
+  "34b-whatsapp-aberto|b:Mensagens 2": [
+   602,
+   186,
+   122,
+   28
+  ],
+  "34b-whatsapp-aberto|b:Artefactos": [
+   442,
+   113,
+   82,
+   28
+  ],
+  "34b-whatsapp-aberto|c:Origem": [
+   1195,
+   621,
+   280,
+   132
+  ],
+  "35-identificar|r:Pen entregue": [
+   221,
+   132,
+   208,
+   124
+  ],
+  "35-identificar|b:Identificar 12 ficheiros": [
+   1195,
+   325,
+   245,
+   28
+  ],
+  "36-tipos-Pen|r:foto_antiga.jpg": [
+   434,
+   403,
+   744,
+   47
+  ],
+  "36-tipos-Pen|r:contas.pdf": [
+   434,
+   328,
+   744,
+   28
+  ],
+  "36-tipos-Pen|r:dados.bin": [
+   434,
+   356,
+   744,
+   47
+  ],
+  "36-tipos-Pen|b:Ler 5 documentos": [
+   1195,
+   623,
+   129,
+   28
+  ],
+  "37-documentos-Pen|#1195,654,278,73": [
+   1195,
+   654,
+   278,
+   73
+  ],
+  "38-exif-Pen|t:3 imagens; 1 com data": [
+   446,
+   131,
+   396,
+   18
+  ],
+  "40-ficheiro-pdf|r:lista_viaturas.pdf": [
+   434,
+   450,
+   744,
+   29
+  ],
+  "40-ficheiro-pdf|b:Marcar": [
+   1208,
+   577,
+   61,
+   28
+  ],
+  "41-ficheiro-marcado|t:Marcado. Lista": [
+   1208,
+   541,
+   239,
+   55
+  ],
+  "41-ficheiro-marcado|b:Verificar": [
+   1195,
+   767,
+   70,
+   28
+  ],
+  "42-ficheiro-zip|r:arquivo.zip": [
+   434,
+   270,
+   744,
+   29
+  ],
+  "43-juntar-lista|i:Nome da lista": [
+   233,
+   502,
+   169,
+   28
+  ],
+  "43-juntar-lista|b:Escolher o ficheiro da lista": [
+   233,
+   807,
+   169,
+   45
+  ],
+  "44-lista-junta|b:Lista de exemplo": [
+   273,
+   1008,
+   129,
+   50
+  ],
+  "45-copias|b:Todas as importações": [
+   221,
+   95,
+   193,
+   36
+  ],
+  "45-copias|i:Cópias idênticas": [
+   438,
+   120,
+   13,
+   13
+  ],
+  "45-copias|b:Procurar": [
+   556,
+   109,
+   71,
+   28
+  ],
+  "45-copias|r:IMG_20261203_101512.jpg": [
+   1248,
+   763,
+   199,
+   89
+  ],
+  "45-copias|i:Lista de hashes": [
+   897,
+   77,
+   147,
+   28
+  ],
+  "45-copias|b:Verificar todo o caso": [
+   233,
+   550,
+   146,
+   28
+  ],
+  "46-verificado|t:Todo o caso, em": [
+   233,
+   425,
+   184,
+   73
+  ],
+  "50-artefactos|k:context": [
+   212,
+   8,
+   364,
+   28
+  ],
+  "50-artefactos|k:find": [
+   810,
+   8,
+   304,
+   28
+  ],
+  "50-artefactos|k:who": [
+   1130,
+   5,
+   358,
+   34
+  ],
+  "50-artefactos|e:nav": [
+   0,
+   45,
+   208,
+   820
+  ],
+  "50-artefactos|#212,132,215,640": [
+   212,
+   132,
+   215,
+   640
+  ],
+  "50-artefactos|#430,132,740,720": [
+   430,
+   132,
+   740,
+   720
+  ],
+  "50-artefactos|#1178,132,315,720": [
+   1178,
+   132,
+   315,
+   720
+  ],
+  "50-artefactos|e:footer": [
+   0,
+   865,
+   1500,
+   35
+  ],
+  "51-pesquisa|i:Palavras": [
+   220,
+   77,
+   210,
+   28
+  ],
+  "51-pesquisa|i:Importação": [
+   1097,
+   77,
+   209,
+   28
+  ],
+  "51-pesquisa|b:Procurar": [
+   1314,
+   77,
+   71,
+   28
+  ],
+  "51-pesquisa|r:Já fiz o depósito": [
+   434,
+   527,
+   744,
+   26
+  ],
+  "51-pesquisa|b:Marcar": [
+   1204,
+   347,
+   61,
+   28
+  ],
+  "52-marcado|c:Marca e nota": [
+   1195,
+   284,
+   265,
+   137
+  ],
+  "53-juntar-ficheiros|b:Ficheiros": [
+   575,
+   235,
+   74,
+   28
+  ],
+  "54-documento-encontrado|c:Onde está o que procurou": [
+   1195,
+   190,
+   265,
+   185
+  ],
+  "54-documento-encontrado|#446,270,514,47": [
+   446,
+   270,
+   514,
+   47
+  ],
+  "55-marcados|b:Marcados": [
+   221,
+   697,
+   208,
+   28
+  ],
+  "56-recuperados|#212,320,215,190": [
+   212,
+   320,
+   215,
+   190
+  ],
+  "56-recuperados|r:O número d": [
+   434,
+   380,
+   744,
+   43
+  ],
+  "56-recuperados|c:Origem": [
+   1195,
+   795,
+   265,
+   57
+  ],
+  "57-linha-tempo|i:Importação": [
+   810,
+   77,
+   508,
+   28
+  ],
+  "57b-dia|#235,205,955,140": [
+   235,
+   205,
+   955,
+   140
+  ],
+  "57b-dia|r:Tudo. Encontramo-nos": [
+   221,
+   823,
+   942,
+   25
+  ],
+  "58-ligacoes|r:Este telefone Delfim": [
+   221,
+   398,
+   942,
+   65
+  ],
+  "58-ligacoes|b:Ver os registos": [
+   1195,
+   523,
+   280,
+   28
+  ],
+  "58b-desenho|#225,265,960,250": [
+   225,
+   265,
+   960,
+   250
+  ],
+  "58c-registos|b:Voltar às ligações": [
+   233,
+   144,
+   127,
+   28
+  ],
+  "59b-conversa-imagem|i:Análise": [
+   273,
+   57,
+   512,
+   28
+  ],
+  "59b-conversa-imagem|#216,208,212,98": [
+   216,
+   208,
+   212,
+   98
+  ],
+  "59b-conversa-imagem|b:Esconder as imagens": [
+   446,
+   220,
+   149,
+   28
+  ],
+  "59b-conversa-imagem|#655,345,485,385": [
+   655,
+   345,
+   485,
+   385
+  ],
+  "60-imagens|b:Esconder as imagens": [
+   789,
+   59,
+   149,
+   28
+  ],
+  "60-imagens|#232,198,152,184": [
+   232,
+   198,
+   152,
+   184
+  ],
+  "60-imagens|c:Datas": [
+   1195,
+   560,
+   265,
+   152
+  ],
+  "61-comparar|b:Comparar": [
+   1204,
+   606,
+   202,
+   28
+  ],
+  "62-parecidas|c:Imagens parecidas": [
+   1195,
+   140,
+   265,
+   1062
+  ],
+  "63-analise|b:Comparar": [
+   766,
+   94,
+   77,
+   28
+  ],
+  "64-comparar|i:A outra cópia": [
+   446,
+   223,
+   724,
+   28
+  ],
+  "64-comparar|i:O que comparar": [
+   446,
+   299,
+   724,
+   28
+  ],
+  "64-comparar|b:Comparar com outra cópia": [
+   446,
+   354,
+   182,
+   28
+  ],
+  "64-comparar|r:05/12/26, 12:09": [
+   434,
+   564,
+   744,
+   25
+  ],
+  "65-resumo-avisos|b:Resumo e avisos": [
+   522,
+   94,
+   121,
+   28
+  ],
+  "66-tabelas|b:Tabelas em bruto": [
+   641,
+   94,
+   125,
+   28
+  ],
+  "70-relatorio|c:Escolher o que sai": [
+   220,
+   57,
+   630,
+   254
+  ],
+  "70-relatorio|b:Ver o que sai": [
+   233,
+   270,
+   98,
+   28
+  ],
+  "71-ver-o-que-sai|c:O que sai": [
+   858,
+   57,
+   630,
+   419
+  ],
+  "71b-palavra|b:Escolher a pasta e exportar": [
+   871,
+   435,
+   186,
+   28
+  ],
+  "72-relatorio-guardado|t:SHA-256: ": [
+   220,
+   119,
+   768,
+   19
+  ],
+  "73-pacote|t:Incluir os ficheiros": [
+   233,
+   102,
+   604,
+   21
+  ],
+  "73-pacote|t:O pacote sai cifrado": [
+   871,
+   372,
+   604,
+   18
+  ],
+  "74-codigo-pacote|e:output": [
+   220,
+   124,
+   423,
+   20
+  ],
+  "74-codigo-pacote|b:Já o escrevi": [
+   220,
+   210,
+   92,
+   28
+  ],
+  "75-pacote-guardado|t:SHA-256 do manifesto": [
+   220,
+   119,
+   768,
+   19
+  ],
+  "80-custodia|c:Cadeia de custódia": [
+   220,
+   57,
+   630,
+   113
+  ],
+  "80-custodia|c:Eventos": [
+   220,
+   568,
+   1268,
+   285
+  ],
+  "80-custodia|c:Pontos de controlo": [
+   858,
+   57,
+   630,
+   503
+  ],
+  "80-custodia|b:Guardar em ficheiro": [
+   871,
+   183,
+   140,
+   28
+  ],
+  "81-declarar|i:Onde ficou guardado": [
+   864,
+   284,
+   596,
+   28
+  ],
+  "81-declarar|b:Declarar": [
+   864,
+   356,
+   69,
+   28
+  ],
+  "82-comparado|b:Comparar com um ponto de controlo guardado": [
+   1109,
+   565,
+   307,
+   28
+  ],
+  "82-comparado|t:Confere:": [
+   864,
+   521,
+   596,
+   36
+  ],
+  "83-bloqueada|i:Palavra-passe": [
+   575,
+   458,
+   350,
+   28
+  ],
+  "83-bloqueada|b:Terminar sessão": [
+   690,
+   539,
+   120,
+   28
+  ],
+  "84-revisor|b:Bloquear": [
+   1068,
+   8,
+   73,
+   28
+  ],
+  "85-licenca|t:Licença de Laboratório": [
+   220,
+   70,
+   768,
+   18
+  ],
+  "86-recuperar|t:Se o caso vem de outro computador": [
+   233,
+   146,
+   768,
+   55
+  ],
+  "87-anular|i:Motivo": [
+   1195,
+   823,
+   265,
+   28
+  ],
+  "88-anulada|t:Importação anulada em": [
+   1195,
+   172,
+   280,
+   91
+  ],
+  "88-anulada|b:Desfazer a anulação": [
+   1195,
+   398,
+   126,
+   17
+  ],
+  "89-iphone|t:Este iPhone não tem palavra-passe": [
+   233,
+   223,
+   768,
+   36
+  ],
+  "89-iphone|t:Pôr uma palavra-passe temporária": [
+   233,
+   356,
+   768,
+   21
+  ],
+  "89-iphone|i:Origem": [
+   233,
+   531,
+   768,
+   28
+  ],
+  "90-iphone-plano|b:Confirmar e importar": [
+   233,
+   552,
+   146,
+   28
+  ],
+  "91-iphone-fim|c:Última importação": [
+   220,
+   264,
+   1268,
+   132
+  ],
+  "92-backup|b:Abrir o backup": [
+   1195,
+   811,
+   109,
+   28
+  ],
+  "94-backup-mensagens|b:Mensagens": [
+   446,
+   296,
+   89,
+   28
+  ],
+  "94-backup-mensagens|b:Analisar": [
+   1013,
+   391,
+   68,
+   28
+  ],
+  "95-iphone-sms|c:Conteúdo": [
+   1195,
+   140,
+   280,
+   68
+  ],
+  "96-resumo-final|c:Caso": [
+   220,
+   57,
+   417,
+   411
+  ],
+  "96-resumo-final|c:Integridade": [
+   220,
+   476,
+   417,
+   312
+  ],
+  "96-resumo-final|c:Fontes de evidência": [
+   645,
+   57,
+   418,
+   420
+  ],
+  "96-resumo-final|c:Por onde começar": [
+   1071,
+   57,
+   417,
+   523
+  ],
+  "96-resumo-final|#1076,180,408,225": [
+   1076,
+   180,
+   408,
+   225
+  ],
+  "97-fechado|k:context": [
+   212,
+   8,
+   359,
+   28
+  ],
+  "98-reabrir|i:Motivo": [
+   233,
+   347,
+   386,
+   28
+  ],
+  "98-reabrir|b:Arquivar caso": [
+   233,
+   492,
+   103,
+   28
+  ]
+ }
+}
