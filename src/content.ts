@@ -53,7 +53,7 @@ export const chapters: Chapter[] = [
 					ul(
 						'**Não desbloqueia telefones.** Não contorna PIN, biometria nem bloqueios de conta, e não adivinha palavras-passe.',
 						'**Não interpreta leis.** A finalidade e a referência da autorização são texto livre. O programa não as valida nem as exige.',
-						'**Não garante recuperar o que foi apagado.** O que recupera aparece sempre à parte, com a palavra «Recuperada».',
+						//	'**Não garante recuperar o que foi apagado.** O que recupera aparece sempre à parte, com a palavra «Recuperada».',
 						'**Não envia nada para fora.** Só sai o que alguém exportar, e fica registado.',
 					),
 					h('Instalação'),
