@@ -46,6 +46,7 @@ main:focus { outline: none; }
 /* A página */
 .app { display: grid; grid-template-columns: 276px minmax(0, 1fr); min-height: 100vh; }
 main { padding: 30px clamp(20px, 3.5vw, 56px) 72px; container-type: inline-size; view-transition-name: page; }
+.copy { max-width: 1240px; margin: 56px auto 0; padding-top: 20px; border-top: 1px solid var(--line); color: var(--quiet); font-size: 0.9rem; text-align: center; }
 article, .home { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
 article > header, .home > header { display: grid; gap: 12px; max-width: 46rem; }
 .intro, .home > header p { font-size: 1.12rem; }

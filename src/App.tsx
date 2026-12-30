@@ -79,6 +79,7 @@ export function App() {
         ) : (
           <Home role={mine} onRole={setRole} />
         )}
+        <footer className="copy">© {new Date().getFullYear()} Todos os direitos reservados: Xavier Francisco Nhagumbe</footer>
       </main>
       {searching && <Search onClose={() => setSearching(false)} />}
     </div>
